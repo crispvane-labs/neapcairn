@@ -1,0 +1,5 @@
+date,total_assets,total_liabilities,currency,notes,account_last_updated
+2026-11-01,250000.00,40000.00,AUD,Baseline snapshot,2026-11-01
+2026-11-15,254500.00,39500.00,AUD,Fortnightly update,2026-11-15
+2026-12-01,248000.00,39000.00,AUD,Market dip,2026-12-01
+2026-12-15,252000.00,38500.00,AUD,Rebounded,2026-12-15

@@ -1,0 +1,25 @@
+# Private local data, reports, logs, and credentials (never commit)
+net_worth_ledger.csv
+state.json
+automation/sidecar.json
+imported_conversation/
+data/*.json
+logs/*.jsonl
+reports/*.md
+!reports/README.md
+external_sources/*
+!external_sources/README.md
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*client_secret*.json
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "last_completed_run_utc": null,
+  "last_run_local_timestamp": null,
+  "last_run_timezone": null,
+  "last_known_file_count": 0,
+  "dismissed_watch_items": [],
+  "notes": "Once a month, spend two minutes adding resolved or false-positive items to dismissed_watch_items (e.g. {\"pattern\": \"...\", \"category\": \"...\", \"dismissed_on\": \"YYYY-MM-DD\", \"reason\": \"...\"}) so the AI stops re-flagging them."
+}
